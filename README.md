@@ -9,6 +9,7 @@
 
 ## :hammer_and_wrench: Languages and Tools
 
+<img src="https://github.com/devicons/devicon/blob/master/icons/salesforce/salesforce-plain.svg" title="Salesforce" alt="Salesforce" width="30" height="30">&nbsp;
 <img src="https://github.com/devicons/devicon/blob/master/icons/c/c-original.svg" title="C" alt="C" width="30" height="30">&nbsp;
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-plain.svg" title="C++" alt="C++" width="30" height="30">&nbsp;
 <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="30" height="30">&nbsp;
